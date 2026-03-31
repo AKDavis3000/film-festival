@@ -15,11 +15,13 @@ const MovieList = () => {
                 {title}&nbsp;({year}) - {director}
               </span>
             </p>
-            <img
-              src={image}
-              alt={alt}
-              className="movieList-img"
-            />
+            <div className="movieListImg-container">
+              <img
+                src={image}
+                alt={alt}
+                className="movieList-img"
+              />
+            </div>
           </li>
         ))}
       </ul>

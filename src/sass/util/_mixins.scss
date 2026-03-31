@@ -1,24 +1,24 @@
-@use './util/index' as i;
+// @use './util/index' as i;
 
-@mixin line-linear-gradient(to right, $purple, $pink, $golden, $yellow) {
-  background: $purple;
-  background: -webkit-linear-gradient(
-    $direction,
-    $purple,
-    $pink,
-    $golden,
-    $yellow
-  );
-  background: -moz-linear-gradient(
-    $direction,
-    $purple,
-    $pink,
-    $golden,
-    $yellow
-  );
-  background: -o-linear-gradient($direction, $purple, $pink, $golden, $yellow);
-  background: linear-gradient($direction, $purple, $pink, $golden, $yellow);
-}
+// @mixin line-linear-gradient(to right, $purple, $pink, $golden, $yellow) {
+//   background: $purple;
+//   background: -webkit-linear-gradient(
+//     $direction,
+//     $purple,
+//     $pink,
+//     $golden,
+//     $yellow
+//   );
+//   background: -moz-linear-gradient(
+//     $direction,
+//     $purple,
+//     $pink,
+//     $golden,
+//     $yellow
+//   );
+//   background: -o-linear-gradient($direction, $purple, $pink, $golden, $yellow);
+//   background: linear-gradient($direction, $purple, $pink, $golden, $yellow);
+// }
 
 @mixin after($width: 100%) {
   &::after {
@@ -28,6 +28,6 @@
     width: $width;
     left: 0;
     bottom: 0;
-    background-color: @include;
+    // background-color: i.$;
   }
 }
